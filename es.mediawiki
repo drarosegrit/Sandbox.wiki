@@ -1,0 +1,1823 @@
+<div id="dokuwiki__site">
+
+<div id="dokuwiki__top" class="site dokuwiki mode_show tpl_dokuwiki">
+
+<div id="dokuwiki__header">
+
+<div class="pad group">
+
+<div class="headings group">
+
+* [[#dokuwiki__content|zum Inhalt springen]]
+
+= [[tiger/Startseite|[[File:/tiger/_media/wiki:logo.png|64x44px]] <span>Tiger-Wiki</span>]] =
+
+
+</div>
+<div class="tools group">
+
+<div id="dokuwiki__sitetools">
+
+=== Webseiten-Werkzeuge ===
+
+<div class="no">
+
+Suche
+<div id="qsearch__out" class="ajax_qsearch JSpopup">
+
+
+
+</div>
+
+</div>
+<div class="mobileTools">
+
+<div class="no">
+
+WerkzeugeDiese Seite bearbeitenÄltere VersionenLinks hierherLetzte ÄnderungenMedien-ManagerÜbersicht
+&gt;
+
+</div>
+
+</div>
+* [[tiger/moko_2016-12-05?do=recent|Letzte Änderungen]]
+* [[tiger/moko_2016-12-05?do=media&ns=|Medien-Manager]]
+* [[tiger/moko_2016-12-05?do=index|Übersicht]]
+
+
+</div>
+
+</div>
+<div class="breadcrumbs">
+
+<div class="trace">
+
+<span class="bchead">Zuletzt angesehen:</span> <span class="bcsep">•</span> [[tiger/mokostart|mokostart]] <span class="bcsep">•</span> <span class="curid">[[tiger/moko_2016-12-05|moko_2016-12-05]]</span>
+
+</div>
+
+</div>
+
+-----
+
+
+</div>
+
+</div>
+<div class="wrapper group">
+
+<div id="dokuwiki__content">
+
+<div class="pad group">
+
+<div class="pageId">
+
+<span>moko_2016-12-05</span>
+
+</div>
+<div class="page group">
+
+<div id="dw__toc">
+
+=== Inhaltsverzeichnis ===
+
+<div>
+
+<ul>
+<li><div class="li">
+
+[[#olaf|Olaf]]
+
+</div>
+<ul>
+<li><div class="li">
+
+[[#verkaufspotentiale|Verkaufspotentiale]]
+
+</div>
+<ul>
+<li><div class="li">
+
+[[#lgv-deegree_enterprise_edition|15627_LGV-deegree_Enterprise_Edition]]
+
+</div></li>
+<li><div class="li">
+
+[[#lubw_datenuebernahme|16405_LUBW_Datenuebernahme]]
+
+</div></li>
+<li><div class="li">
+
+[[#mobiler_client_tlvermgeo|Mobiler_Client_TLVermGeo]]
+
+</div></li>
+<li><div class="li">
+
+[[#tlda_dl_kontingent|TLDA_DL_Kontingent]]
+
+</div></li>
+<li><div class="li">
+
+[[#tlvermgeo_proofofconcept_3d|16407_TLVermGeo_ProofOfConcept_3D]]
+
+</div></li>
+<li><div class="li">
+
+[[#tmil_geoproxy_georedaktion_erweiterungen_92_k_eur|16324_TMIL_Geoproxy_GeoRedaktion_Erweiterungen 92 k EUR]]
+
+</div></li>
+<li><div class="li">
+
+[[#itzbund_ilmenau_dee|16412_ITZBund_Ilmenau_dEE]]
+
+</div></li></ul>
+</li>
+<li><div class="li">
+
+[[#projektabwicklung|Projektabwicklung]]
+
+</div>
+<ul>
+<li><div class="li">
+
+[[#mlr_xplanbox_betriebskonzept|16302_MLR_xPlanBox_Betriebskonzept]]
+
+</div></li>
+<li><div class="li">
+
+[[#lgl_bw_geo_it|14307_LGL_BW_Geo_IT]]
+
+</div></li>
+<li><div class="li">
+
+[[#melur_sh_dee|15907_Melur_SH_dEE]]
+
+</div></li>
+<li><div class="li">
+
+[[#deegree_enterprise_edition|deegree Enterprise Edition]]
+
+</div></li>
+<li><div class="li">
+
+[[#geocatbridge2|GeoCatBridge2]]
+
+</div></li></ul>
+</li></ul>
+</li>
+<li><div class="li">
+
+[[#brit|Brit]]
+
+</div>
+<ul>
+<li><div class="li">
+
+[[#verkaufspotentiale1|Verkaufspotentiale]]
+
+</div>
+<ul>
+<li><div class="li">
+
+[[#dataport_ti75_strategie|Dataport TI75 Strategie]]
+
+</div></li>
+<li><div class="li">
+
+[[#dataport_dl_ausschreibung|Dataport – DL Ausschreibung]]
+
+</div></li>
+<li><div class="li">
+
+[[#lgv_deegree_enterprise_edition|LGV / deegree Enterprise Edition]]
+
+</div></li>
+<li><div class="li">
+
+[[#dataport_elbe_anbindung_an_bil|Dataport / Elbe+ Anbindung an BIL]]
+
+</div></li>
+<li><div class="li">
+
+[[#itzbund_dee|ITZBund dEE]]
+
+</div></li>
+<li><div class="li">
+
+[[#bkg_dee|16417_BKG_dEE]]
+
+</div></li>
+<li><div class="li">
+
+[[#melur_schleswig-holstein|MELUR Schleswig-Holstein]]
+
+</div></li>
+<li><div class="li">
+
+[[#lvermgeo_s-h|LVermGeo S-H]]
+
+</div></li>
+<li><div class="li">
+
+[[#lkee_xplanung|16420_LKEE_XPlanung]]
+
+</div></li>
+<li><div class="li">
+
+[[#lubw_dee_verlaengerung_betrieb_um_vier_jahre|LUBW dEE Verlängerung Betrieb um vier Jahre]]
+
+</div></li>
+<li><div class="li">
+
+[[#oesterreich_bmlfuw_dee|16419_Oesterreich_BMLFUW_dEE]]
+
+</div></li>
+<li><div class="li">
+
+[[#bsh_dee|BSH dEE]]
+
+</div></li></ul>
+</li>
+<li><div class="li">
+
+[[#sonstiges|Sonstiges]]
+
+</div>
+<ul>
+<li><div class="li">
+
+[[#dataport_elbe_nutzung_durch_bremen|Dataport / Elbe+ Nutzung durch Bremen]]
+
+</div></li>
+<li><div class="li">
+
+[[#landesvermessung_rheinland_pfalz|Landesvermessung Rheinland Pfalz]]
+
+</div></li></ul>
+</li>
+<li><div class="li">
+
+[[#projekte|Projekte]]
+
+</div>
+<ul>
+<li><div class="li">
+
+[[#dataport_elbe_stufe_2|Dataport / Elbe+ Stufe 2]]
+
+</div></li></ul>
+</li>
+<li><div class="li">
+
+[[#intern|Intern]]
+
+</div></li>
+<li><div class="li">
+
+[[#marketing|Marketing]]
+
+</div></li></ul>
+</li>
+<li><div class="li">
+
+[[#lothar|Lothar]]
+
+</div>
+<ul>
+<li><div class="li">
+
+[[#verkaufspotentiale2|Verkaufspotentiale]]
+
+</div>
+<ul>
+<li><div class="li">
+
+[[#krzn_-_einfuehrung_dee|KRZN - Einführung dEE]]
+
+</div></li>
+<li><div class="li">
+
+[[#norbit_-_homogenisierung_unter_qgis|norbit - Homogenisierung unter QGIS]]
+
+</div></li>
+<li><div class="li">
+
+[[#lvgl_-_homogenisierung|LVGL - Homogenisierung]]
+
+</div></li>
+<li><div class="li">
+
+[[#stadt_remscheid_einfuehrung_dee|Stadt Remscheid – Einführung dEE]]
+
+</div></li>
+<li><div class="li">
+
+[[#stadt_wuppertal_einfuehrung_dee|Stadt Wuppertal – Einführung dEE]]
+
+</div></li>
+<li><div class="li">
+
+[[#t-systems_-_konzeptphase|T-Systems - Konzeptphase]]
+
+</div></li>
+<li><div class="li">
+
+[[#stadt_frankfurt_-_einfuehrung_dee|Stadt Frankfurt - Einführung dEE]]
+
+</div></li>
+<li><div class="li">
+
+[[#lat_lon_-_dee|lat/lon - dEE]]
+
+</div></li></ul>
+</li>
+<li><div class="li">
+
+[[#projektarbeit|Projektarbeit]]
+
+</div>
+<ul>
+<li><div class="li">
+
+[[#lgl_bw_-_geoit|LGL BW - GeoIT]]
+
+</div></li>
+<li><div class="li">
+
+[[#enbw_odr_-_homogenisierung_von_arcfmut|EnBW ODR - Homogenisierung von ArcFMUT]]
+
+</div></li></ul>
+</li></ul>
+</li></ul>
+
+
+</div>
+
+</div>
+= Olaf =
+
+<div class="level1">
+
+Meine Woche:<br />
+
+
+<ul>
+<li><div class="li">
+
+05.12.2016 - Intern: Moko - TMIL: Abrechnung Oracle WLS erstellen - MLR : xPlanung Fertigstellung des Konzeptes planen und an FTS senden
+
+</div></li>
+<li><div class="li">
+
+06.12.2016 - MLR-xPlanung: Konzept befüllen und Folien erstellen - Geo-IT: Aufgaben Matrix Betrieb (operation) vervollständigen und an den Kunden senden
+
+</div></li>
+<li><div class="li">
+
+07.1.2016 - LGV: Einführungskonzept fortschreiben - MLR-xPlanung: Konzept befüllen und Folien erstellen
+
+</div></li>
+<li><div class="li">
+
+08.12.2016 - MLR-xPlanung: Konzept befüllen und Folien erstellen
+
+</div></li>
+<li><div class="li">
+
+09.12.2016 - Geoproxy Thüringen in Erufrt - Weihnachts-JourFix
+
+</div></li></ul>
+
+
+</div>
+<div class="secedit editbutton_section editbutton_1">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+== Verkaufspotentiale ==
+
+<div class="level2">
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_2">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== 15627_LGV-deegree_Enterprise_Edition ===
+
+<div class="level3">
+
+Status: '''Konzept ist in der Erstellung - dataport am 02.12. mit Eingebunden'''
+
+Aufgaben:
+
+<ul>
+<li><div class="li">
+
+Gliederung erstellen und an Hr. Tegtmeier senden = erfolgt
+
+</div></li>
+<li><div class="li">
+
+Einführungskonzept erstellen = in Arbeit
+
+</div></li></ul>
+
+Termine:
+
+<ul>
+<li><div class="li">
+
+Gliederung an Kunden senden = 24.11.
+
+</div></li>
+<li><div class="li">
+
+Einführungskonzept erstellen = bis KW 50
+
+</div></li></ul>
+
+Gliederungsvorschlag (Einführungskonzept in der Version 0.3): https://drive.google.com/open?id=0B0Tbz39Yzm69LUM2SW9ubUdNQUk
+
+Stundebericht: https://docs.google.com/spreadsheets/d/1vmq1yFtg3K3MHjrfJPH3vMEUKKoNpfKQWd2k9KDVfWE/edit#gid=0
+
+
+</div>
+<div class="secedit editbutton_section editbutton_3">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== 16405_LUBW_Datenuebernahme ===
+
+<div class="level3">
+
+Status: '''Indikatives Angebot mit LUBW abgesteimmt.'''
+
+Beschreibung: Fortführung des Betriebs „INSPIRE as an Service“ beim LUBW
+
+Aufgaben und Termien:
+
+<ul>
+<li><div class="li">
+
+KW 45: OS und JS haben mit dem Kunden über die Weiterentwicklungen gesprochen = erledigt
+
+</div></li>
+<li><div class="li">
+
+bis KW 49: Gemeinsam mit FTS ein '''Indikatives Angebot erarbeiten''' = erledigt
+
+</div></li></ul>
+
+Ergebnis der Gespräche in KW 45:
+
+<ul>
+<li><div class="li">
+
+Kunde möchte gerne um 4 Jahr verlängern, bei der Möglichkeit jährlich auszusteigen.
+
+</div></li>
+<li><div class="li">
+
+ListenpunktGeld ist nicht das Problem (Ellmenreich), aber das Vorhaben muss duch den Haushälter genehmigt werden.
+
+</div></li>
+<li><div class="li">
+
+Kunde möchte eine automaisierte Auswertung der Nutzung der Dienste 1 MT = FTS wird grit beauftragen, da es zu Aufwändig ist das LUBW einen Tag ebauftrag (Stichwort; Haushälter)
+
+</div></li>
+<li><div class="li">
+
+Wenn LUBW Beauftrag, dann auch ein Budget für die Weiterentwicklung
+
+</div></li>
+<li><div class="li">
+
+LUBW hat einen Mangel an den Dienste erkannt, und möchte diesen geprüft wissen wollen. = Im deegree ist kein Mangel, deren Metadatensystem hat ein Mangel
+
+</div></li></ul>
+
+Indikatives Angebot: U:\grit\Verkaufspotentiale\Verkaufspotentiale_2016\16405_LUBW_Datenuebernahme\3_Vertragsunterlagen\20161123_LUBW_dEE+Cloud_Indik.-Angebot_Verlaengerung_V0.55.docx
+
+
+</div>
+<div class="secedit editbutton_section editbutton_4">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== Mobiler_Client_TLVermGeo ===
+
+<div class="level3">
+
+Next Aktion: '''Dieses Jahr nicht mehr !!'''
+
+Aufgaben:
+
+<ul>
+<li><div class="li">
+
+'''Wir werden eine Aufwandsabschätzung und einen Funktionsumfang erstellen = erledigt'''
+
+</div></li>
+<li><div class="li">
+
+Mit Hr. Engel die Beauftragung besprechen = offen
+
+</div></li></ul>
+
+Termin:
+
+<ul>
+<li><div class="li">
+
+KW 36 - Aufwandsaschätzung Kundenlike machen = in Arbeit
+
+</div></li>
+<li><div class="li">
+
+KW 39 - Aufwandsaschätzung Kundenlike machen = erledigt
+
+</div></li>
+<li><div class="li">
+
+KW 46 - Wenn möglich Angebot an Hr. Engel senden = offen
+
+</div></li></ul>
+
+
+</div>
+<div class="secedit editbutton_section editbutton_5">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== TLDA_DL_Kontingent ===
+
+<div class="level3">
+
+Beschreibung: Das Landesamt für Denkmalpflege und Archäologie sucht eine Lösung zur Ablöse seiner bisherigen Web-Oberfläche.
+
+Status: '''Nix neues, Kunden auch noch nicht angerufen !'''
+
+Aufgaben:
+
+<ul>
+<li><div class="li">
+
+KW 24 - Abstimmung mit Fr. Schicktanz, was geht mittels Geoproxy-Clienten = erfolgt
+
+</div></li>
+<li><div class="li">
+
+KW 25 - Telko mit dem Kunden = erfolgt
+
+</div></li>
+<li><div class="li">
+
+KW 35 - Erneute Kontkataufnahme mit dem Kunden = offen
+
+</div></li>
+<li><div class="li">
+
+KW 36 - Angebot erstellen = offen
+
+</div></li>
+<li><div class="li">
+
+KW 38 - Interne Abstimmung mit Erik und dann mit Fr. Schicktanz = erledigt
+
+</div></li>
+<li><div class="li">
+
+KW 39 - Rückmeldung an TF und AR geben = erledigt
+
+</div></li>
+<li><div class="li">
+
+KW 45/46 - Freitag - Kunden anrufen = nicht erreicht
+
+</div></li>
+<li><div class="li">
+
+KW 47 - Kunden anrufen = in Arbeit
+
+</div></li></ul>
+
+Hinweis:
+
+<ul>
+<li><div class="li">
+
+Vorschlag OS: Nicht mehr mit beschäftigen, da a. der Kunde kein Geld hat und b. es zur Zeit keine technsiche Lösung gibt.
+
+</div></li></ul>
+
+
+</div>
+<div class="secedit editbutton_section editbutton_6">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== 16407_TLVermGeo_ProofOfConcept_3D ===
+
+<div class="level3">
+
+Status: '''KEIN Thema für dieses Jahr, im nächsten Jahr weiterverfolgen.''' Informationen von Hr. Engel, das TLVermGeo macht dann etwas wenn es die OCG als Standard definiert, dann einen Auftrag an uns zu geben ist Hr. Engel nicht abgeneigt.
+
+Hinweis: Idee für ein „Proof Of Cencept 3D“ über 5 Tage bekannt gegeben, um seine 3D-Gebäude in einem Web-Browser anzuzeigen.
+
+Aufgaben:
+
+<ul>
+<li><div class="li">
+
+Status der Darstellung von 3D-Daten beim OCG prüfen.
+
+</div></li></ul>
+
+Termine:
+
+<ul>
+<li><div class="li">
+
+KW 39 - Fr. Athina Trakas wegen der OCG-Standards ansprechen = in Arbeit, bisher nicht erreicht.
+
+</div></li>
+<li><div class="li">
+
+KW 45 - Fr. Athina Trakas wegen der OCG-Standards ansprechen = in Arbeit
+
+</div></li></ul>
+
+
+</div>
+<div class="secedit editbutton_section editbutton_7">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== 16324_TMIL_Geoproxy_GeoRedaktion_Erweiterungen 92 k EUR ===
+
+<div class="level3">
+
+Status: '''Kunde wird diesbezüglich nicht mehr bestellen''' , da die internen Laufzeiten für eine Bestellung zu lang sind. Bestellung wird im nächsten Jahr passieren. Fr. Schicktanz hat einen neuen Haushälter ab 2017 (eine Frau), den Sie noch nicht kennt. Generell sit der Haushalt in Th aber genhemigt war 2016/17 ein Doppelhaushalt.
+
+Beschreibung: Update der Administrations-Werkzeuge - Die Anwendungen sollen Anwenderfruendlicher werden !
+
+'''HINWEIS: Die dann vorhanden Version geht nur für Oralce, eine Umstellung für PostgreSQL ist dann noch offen!'''
+
+Das Vorhaben hat zwei Stufen:
+
+[http://vtiger.werne.grit.de/index.php?action=DetailView&module=Potentials&record=16121&parenttab=My%20Home%20Page V-Tiger - Eintrag]
+
+Benötigte Ressourcen: CG, SN, EJ, STR
+
+Aufgaben und Termine:
+
+<ul>
+<li><div class="li">
+
+KW 38 - Entscheidung vom Kunden abholen, was dieses Jahr noch umgesetzt werden soll = in Arbeit
+
+</div></li>
+<li><div class="li">
+
+KW 39 - Rückmeldung von HR Müller mit EJ abstimmen = in Arbeit
+
+</div></li>
+<li><div class="li">
+
+KW 44 - Angebot erstellen = erledigt
+
+</div></li>
+<li><div class="li">
+
+KW 45 - Angebot an FTS versandt= erledigt
+
+</div></li>
+<li><div class="li">
+
+KW 47 - KW 03-17 - Erwarteter Auftragseingang = offen
+
+</div></li></ul>
+
+
+</div>
+<div class="secedit editbutton_section editbutton_8">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== 16412_ITZBund_Ilmenau_dEE ===
+
+<div class="level3">
+
+<div class="table sectionedit10">
+
+{|
+| http://vtiger.werne.grit.de/index.php?module=Potentials&parenttab=Sales&action=DetailView&record=16050
+|}
+
+
+</div>
+Beschreibung: ITZBund setzen deegree für die INSPIRE konforme Bereitstellung von Verkehrsnetzen ein. Sie sind an deegree Enterprise Edition interessiert.
+
+Status: '''Freigabe der Unterstützung zum Paketmanagement ist erfolgt, Angebot kann gelegt werden'''
+
+Aufgaben und Termine:
+
+<ul>
+<li><div class="li">
+
+KW 38 - OS wird noch einmal bei Hr. Klipp nachhaken = offen
+
+</div></li>
+<li><div class="li">
+
+KW 45 - Nach Abstimmung mit Torsten Freigabe der Linux-Version an Hr. Klipp senden, dann ein Angebot durch BS an Kunden senden = erledigt
+
+</div></li>
+<li><div class="li">
+
+KW 46 - Angebot muss gelegt werden = In Arbeit
+
+</div></li></ul>
+
+
+</div>
+<div class="secedit editbutton_section editbutton_9">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+== Projektabwicklung ==
+
+<div class="level2">
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_11">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== 16302_MLR_xPlanBox_Betriebskonzept ===
+
+<div class="level3">
+
+Status: Für den 14.12.2016 ist eine Statusworkshop in Stuttgart geplant.
+
+Aufgaben und Termine: Bis Mitte Januar soll das Konzept fertig sein. OS benötigt von BS Anfang Januar QS-Zeit [[File:/tiger/lib/images/smileys/icon_smile.gif|class=icon|:-)]] ich denke 1-2 Tage
+
+<pre class="code">Agenda:
+10.00 - 10.05    Begrüßung, Vorstellung der Teilnehmer
+10.05 - 12.00    Aktueller Stand des Betriebs- und Servicekonzeptes Shared Service BPlan BW inkl. Diskussion
+                 - Zielsetzung
+                 - Aufbau und Struktur
+                 - Status Quo inkl. Kernaussagen
+                 - Metadaten
+12.00 - 12.15    Zusammenfassung der Ergebnisse 
+12.15 - 12.30    Weiteres Vorgehen
+12.30            Ende des Workshops </pre>
+Teilnehmer: AN: Johanens Schöniger Chrisa Pappa Olaf Schimmich Ralf Peters
+
+AG: Hr. Dr. Dinter (DVV) Hr. Müller (DVV) Hr. Beyer (MLR) Hr. Höhne (LGL) Hr. Schön (Landkreis Rems-Murr-Kreis) Hr. Schulz (Stadt Freiburg) Hr. Seeger (Stadt Stuttgart) Hr. Zirkel (KIRU)
+
+
+</div>
+<div class="secedit editbutton_section editbutton_12">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== 14307_LGL_BW_Geo_IT ===
+
+<div class="level3">
+
+Status: Normale Projektarbeit
+
+Aufgaben:
+
+<ul>
+<li><div class="li">
+
+AP Betrieb und operation = RASCI Matrix erstellen
+
+</div></li>
+<li><div class="li">
+
+AP Monitoring und Berichtswesen = Abstimmung mit APs und Kunden
+
+</div></li></ul>
+
+Leistungen im November durch OS: 62,5 h LL: 85,5 h
+
+
+</div>
+<div class="secedit editbutton_section editbutton_13">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== 15907_Melur_SH_dEE ===
+
+<div class="level3">
+
+Status: Rückmeldung von Kunden erhalten.
+
+<pre class="code">Hallo Herr Schimmich, 
+
+ganz kurz eine Rückmeldung von uns zur gestrigen Präsentation: 
+Unsere Ausarbeitung und Vorgehensweise kam gut an, es gab keine Widerrede. 
+Falls Herr Albrecht noch Einwände hat kann er Sie gerne melden. 
+
+Weiteres dann im Laufe der nächsten Woche denke ich.</pre>
+Next Aktion: Detaileirte Rückmeldung vom Termin am 30.11 einholen.
+
+Aufgaben:
+
+<ul>
+<li><div class="li">
+
+Konzeption (Einführungskonzept) erstellen = in Arbeit
+
+</div></li>
+<li><div class="li">
+
+Umsetzung beim MELUR mit dataport klären = erledigt
+
+</div></li>
+<li><div class="li">
+
+Workshop planen = in Arbeit
+
+</div></li>
+<li><div class="li">
+
+Lenkungsrunde des Kunden am 30.11.16 = Zuarbeiten in Form von Folien erstellen = erledigt
+
+</div></li></ul>
+
+Termine:
+
+<ul>
+<li><div class="li">
+
+KW 46 - Erstes Kennenlernen Daneke, Albrecht und Hr. Schimmich = erledigt
+
+</div></li>
+<li><div class="li">
+
+KW 47 - Zuarbeiten von Folien für Hr. Daneke = in Arbeit
+
+</div></li>
+<li><div class="li">
+
+KW 47 - Aktuelles Whitepaper an HR. Daneke und Hr. Albrecht senden = erledigt
+
+</div></li>
+<li><div class="li">
+
+KW 48 - Lenkungsrunde am 30.11.16 = grit steuert 2-3 Folien bei.
+
+</div></li></ul>
+
+Zuarbeit grit: U:\grit\Verkaufspotentiale\Verkaufspotentiale_2016\15907_Melur_SH_dEE\4_Projektdokumente\Lenkungsausschuss_3011_2016\Zuarbeit_grit_161122_V1.0.pptx
+
+Folien von Hr. Daneke - Stand - 24.11. : U:\grit\Verkaufspotentiale\Verkaufspotentiale_2016\15907_Melur_SH_dEE\4_Projektdokumente\Lenkungsausschuss_3011_2016\vorstellung_degree_lenkungsrunde.pptx
+
+
+</div>
+<div class="secedit editbutton_section editbutton_14">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== deegree Enterprise Edition ===
+
+<div class="level3">
+
+<div class="table sectionedit16">
+
+{|
+! Issuse
+! Beschreibung
+! Link zum Git-Hub
+|-
+| #2
+| Java-Versionen, welche zum Testen für das LGV/Dataport verwendet werden sollen, dokumentiert
+| https://github.com/deegree-enterprise/deegree-ee/issues/2
+|}
+
+
+</div>
+Die anderen „Issus“ werden ab der näcshten Wo. 12.12. von Erik verteilt
+
+
+</div>
+<div class="secedit editbutton_section editbutton_15">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== GeoCatBridge2 ===
+
+<div class="level3">
+
+Software + Lizenz besorgt.
+
+Frage: Wer testet wann was?
+
+Skill: Anne
+
+
+</div>
+<div class="secedit editbutton_section editbutton_17">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+= Brit =
+
+<div class="level1">
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_18">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+== Verkaufspotentiale ==
+
+<div class="level2">
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_19">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== Dataport TI75 Strategie ===
+
+<div class="level3">
+
+'''Beschreibung:''' Siehe [http://vtiger.werne.grit.de/index.php?module=Potentials&parenttab=Sales&action=DetailView&record=14742 vtiger] MK möchte die strategische Ausrichtung von TI75 definieren, um sich vor allem intern zu positionieren. MK verfolgt mit Facility Management ein neues Thema.<br />
+'''Ziel:''' dEE bei TI75 als strategisches Produkt positionieren, Stärkung von TI75 als Geo IT Administrator und Akquise von damit verbundener Unterstützungsleistung für die grit. Strategisches Nebenziel: grit behält Meinungsführerschaft bei TI75.<br />
+
+
+Merker: - Gibt Vorstellungstermin am 13.12. für Herrn Jobst Abteilung LP (Planung Netze), gemeinsame Sicht auf Glasfaser, wird Weboffice und ELBE+ vorgestellt. Vorstand soll auch teilnehmen.<br />
+- Im Dezember findet Termin mit Frau Zopke (Vorgesetze von Krohne), Frau Ehmke, Herr Krohne und Herr Scholz (Vorgesetzter von Jobst) statt. Herr Kaminski vermutet, dass es um die organisatorische Zuordnung von ELBE+ geht und hat Zweifel, dass der T-Bereich da gut vertreten wird.<br />
+
+
+'''Zu tun:'''
+
+<ul>
+<li><div class="li">
+
+Schulung dEE wird von AB vorbereitet.<br />
+
+
+</div></li></ul>
+
+'''Termine:''' neuer Schulungstermin ist am 25. und 26. Januar 2017 geplant.
+
+
+</div>
+<div class="secedit editbutton_section editbutton_20">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== Dataport – DL Ausschreibung ===
+
+<div class="level3">
+
+'''Beschreibung:''' Zuschlag ist an Fujitsu gegangen.
+
+'''Zu tun:''' Beauftragung von Fujitsu abwarten. Uns als ersten fachlichen Ansprechpartner bei Fujitsu weiter positionieren. Mit JS das Vorgehen dazu abstimmen. Am 28.11.2016 stimmt JS mit Britta Latzen und Axel Obenauf das weitere Vorgehen mit MK und DE ab. Weiterer Termin findet am 5.12. statt, da im ersten Termin nur das ArcFM UT Umfelsd thematisiert werden konnte.<br />
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_21">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== LGV / deegree Enterprise Edition ===
+
+<div class="level3">
+
+'''Beschreibung:''' [http://vtiger.werne.grit.de/index.php?action=DetailView&module=Potentials&record=15641&parenttab=Sales vtiger] EVB-IT DL-Vertrag über 7 PT für die Erstellung des Einführungskonzeptes ist in KW 35 an Herrn Tegtmeyer gegangen. Per Email hat Herr Tegtmeyer bestätigt, dass wir den Auftrag erhalten, offizieller Auftrag liegt noch nicht vor ist aber in Arbeit.<br />
+'''Zu tun:'''
+
+<ul>
+<li><div class="li">
+
+'''Im Rahmen des Einführungskonzeptes muss ein Termin für die Auslieferung von dEE ermittelt werden. Auf Anfrage von Herrn Tegtmeyer wurde von BS als Liefertermin für dEE Anfang Februar 2017 genannt.'''
+
+</div></li></ul>
+
+
+</div>
+<div class="secedit editbutton_section editbutton_22">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== Dataport / Elbe+ Anbindung an BIL ===
+
+<div class="level3">
+
+'''Beschreibung:''' Anbindung von ELBE+ an BIL wird von LGV vorangetrieben, dazu fanden bereits mehrere Gespräche statt. Die technische Schnittstellenbeschreibung haben wir vom LGV erhalten<br />
+'''Ziel:''' Akquise eines Auftrages zur Anbindung von ELBE+ an BIL. Knowhow über BIL abgreifen.<br />
+'''Zu tun:'''
+
+<ul>
+<li><div class="li">
+
+WS zur Abstimmung der Technik mit BIL und LGV findet am 12.12.16, muss vorbereitet werden. Wir erhalten in dieser Woch noch Informationen zur geplanten Agenda.<br />
+
+
+</div></li></ul>
+
+'''Termine:''' WS 12.12.16
+
+
+</div>
+<div class="secedit editbutton_section editbutton_23">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== ITZBund dEE ===
+
+<div class="level3">
+
+'''Beschreibung:''' [http://vtiger.werne.grit.de/index.php?action=DetailView&module=Potentials&record=16050&parenttab=My%20Home%20Page vtiger] ITZBund setzen deegree für die INSPIRE konforme Bereitstellung von Verkehrsnetzen ein. Sie sind an deegree Enterprise Edition interessiert.<br />
+'''Zu tun:'''
+
+<ul>
+<li><div class="li">
+
+Für eine Bedarfsmeldung an seine vorgesetzte Behörde benötigt er die Zusage, dass wir den Redhat Paketmanager unterstützen. OS hat mit TF den erforderlichen Aufwand mit 10 PT abgeschätzt. Ziel ist, dass lat/lon diese Paketierung übernimmt.<br />
+
+
+</div></li>
+<li><div class="li">
+
+BS hat in KW Rückmeldung an Herrn Klipp (Prinzipielle Zusage) gegeben. Herr Klipp bereitet in KW47 die Bedarfsmeldung vor, er hat von 5-7 Installationen gesprochen. Ca. 2-3 Monate dauert es dann bis wir Angebotsaufforderung bekommen. Diese kommt dann zentral von der Beschaffungsstelle aus Frankfurt.
+
+</div></li>
+<li><div class="li">
+
+Mit JS und dem zuständigen Vertriebskollegen Herrn Walk habe ich gesprochen, BS fragt nach, was der Termin von Frau Franke beim ITZBund ergeben hat.
+
+</div></li></ul>
+
+
+</div>
+<div class="secedit editbutton_section editbutton_24">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== 16417_BKG_dEE ===
+
+<div class="level3">
+
+'''Beschreibung:''' * Parallel nutzen wir unsere „BKG-Kanäle“, Herrn Kutterer. Herr Kutterer hat unser Whitepaper von Michael erhalten und will es vor Weihnachten noch lesen. Email von Michael beachten: Wenn ITZBund IT Dienstleister des BKG wird, möchte das BKG das alleinige Sagen zu Geothemen haben. Das soll bei unseren Aktivitäten bzgl. ITZBund beachtet werden.
+
+
+</div>
+<div class="secedit editbutton_section editbutton_25">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== MELUR Schleswig-Holstein ===
+
+<div class="level3">
+
+'''Beschreibung:''' [http://vtiger.werne.grit.de/index.php?action=DetailView&module=Potentials&record=16059&parenttab=My%20Home%20Page vtiger] Das MELUR möchte deegree Enterprise für den Aufbau der GDI-MELUR sowie ggf. für INSPIRE einsetzen.<br />
+'''Zu tun:'''<br />
+* siehe OS
+
+
+</div>
+<div class="secedit editbutton_section editbutton_26">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== LVermGeo S-H ===
+
+<div class="level3">
+
+'''Beschreibung:''' Frau Ruhe möchte für INSPIRE und GDI dEE testen, sie war hochinteressiert an Plotservice, Betrieb bei Dataport sieht sie eher viel später. dEE muss in ihrer Zielarchitektur laufen (unter ihrem Tisch) oder ggf. als dedizierter Server bei Dataport.<br />
+'''Zu tun:'''<br />
+
+
+<ul>
+<li><div class="li">
+
+Verzahnung mit Albrecht beachten. Herr Albrecht hat sich mit dem LVermGeo am 4.11. getroffen und Anforderungen Drucken über Dienste besprochen. Dort war auch jemand von der Landesstraßenbaubehörde dabei und es ging um die technischen Anforderungen an das Drucken über Dienste.
+
+</div></li>
+<li><div class="li">
+
+Telefonat mit Frau Ruhe hat ergeben, dass sie dEE gerne testen möchte, aber nicht mehr in diesem Jahr. Sie haben deegree im Einsatz und sie könnte sich vorstellen, dass die community Edition für sie ausreichend ist. Ich rufe Frau Ruhe im Januar wieder an und organisiere ggf. eine Telko gemeinsam mit OS.
+
+</div></li>
+<li><div class="li">
+
+Sie könnte sich auch vorstellen, dass sie einen MA zum Hands on WS zum MELUR schickt, das muss aber mit MELUR und Dataport abgestimmt werden. Wie ist da der Stand?
+
+</div></li>
+<li><div class="li">
+
+Frau Ruhe hat auf den GDI SH Tag am 23.2.2017 hingewiesen, da sollten wir auf jeden Fall teilnehmen. Ggf. ist eine Firmenpräsentation noch möglich. OS ruft Herrn Daneke wegen des Termins 23.2.2017 an und fragt nach, inwieweit Dataport beteiligt ist. Danach ruft AR Frau Ehmke an. Ich habe mit Herrn Eckard dazu telefoniert. Er könnte sich vorstellen, dass wir gemeinsam mit Dataport dort auftreten.<br />
+
+
+</div></li></ul>
+
+
+</div>
+<div class="secedit editbutton_section editbutton_27">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== 16420_LKEE_XPlanung ===
+
+<div class="level3">
+
+'''Beschreibung:''' Sind lat/lon Kunde und setzen die XPLanBox ein. Herr Bimüller ist daran interessiert, dEE as a Platform einzusetzen und den kreisanghörigen Kommunen anzubieten. Er möchte seine Vorgesetzten dafür gewinnen und plant im April eine Präsentation unseres Angebotes beim Landrat und ausgewählten Vertretern der Kommunen. Dafür braucht er von uns Infomaterial und Preise.<br />
+'''zu tun:'''<br />
+
+
+<ul>
+<li><div class="li">
+
+Beschreibung dEE as a Platform ist an TF gegangen.
+
+</div></li>
+<li><div class="li">
+
+Herr Bimüller bekommt ein Angebot ohne Fujitsu mit einem für ihn akzeptierbaren Preis und das Papier dEE as a Platform ohne Fujitsu Bezüge. Vorher stimmen wir uns mit TF bzgl. des potentiellen Budgets ab. Herrn Bimüller wurde von TF in der Vergangenheit ein Preis von 1978 Euro pro Monat genannt plus 4300 Euro Einrichtungskosten, das war ihm zu hoch. Von Fujitsu erhalten wir in KW 49 einen neuen Preis, dann sehen wir weiter, welche Größenordnung wir an Bimüller geben. Terminvorschläge für April müssen in KW49 abgestimmt werden.<br />
+
+
+</div></li></ul>
+
+
+</div>
+<div class="secedit editbutton_section editbutton_28">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== LUBW dEE Verlängerung Betrieb um vier Jahre ===
+
+<div class="level3">
+
+'''Beschreibung:''' Fortführung des Betriebs „INSPIRE as an Service“ '''zu tun:'''Ich erstelle in KW48 das indikative Angebot. Telko am 2.12. ergab noch Änderungswünsche, ich passe unser Angebot in KW 49 an.
+
+
+</div>
+<div class="secedit editbutton_section editbutton_29">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== 16419_Oesterreich_BMLFUW_dEE ===
+
+<div class="level3">
+
+'''Beschreibung:'''Kontakt von der INSPIRE Konferenz, sie sind an dEE interessiert. Ich habe ein Angebot für einen Hands on WS erstellt, welches von TF in KW 48 an das BMLFUW gegangen ist. Es gab noch in KW48 eine Rückmeldung, dass sie sich nach dem 14.12.2017 dazu melden.
+
+
+</div>
+<div class="secedit editbutton_section editbutton_30">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== BSH dEE ===
+
+<div class="level3">
+
+'''Beschreibung:''' Herr Schreyer vom Bundesamt für Seeschifffahrt und Hydrographie hat sich über die dEE Webseite mit TF in Verbindung gesetzt und nach Lizensierungsmodellen und Preisen gefragt. Ich habe ihnen Infos zur Lizensierung und Pflege gegeben, daraufhin haben sie nach Testmöglichkeiten und Preisen gefragt. Ich rufe Herrn Schreyer an, um Hintergrundinfos zum ITZBund und Einsatz von dEE zu erhalten und um ihnen Preise zu nennen. Bisher habe ich ihn nicht erreicht.
+
+
+</div>
+<div class="secedit editbutton_section editbutton_31">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+== Sonstiges ==
+
+<div class="level2">
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_32">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== Dataport / Elbe+ Nutzung durch Bremen ===
+
+<div class="level3">
+
+'''Beschreibung:''' Bremen ist an einer Nutzung von ELBE+ interessiert, LGV möchte Bremen ELBE+ zur Verfügung stellen, dazu fanden Gespräche auf der Intergeo statt. AP in Bremen sind Herr Beulke und Herr Tobias Dewald. Lt. Herrn Tegtmeyer befindet sich das Vorhaben noch in der Anfangsphase, vorrangig werden die Themen GDI und INSPIRE gemeinsam mit Bremen aufgebaut.<br />
+'''Ziel:''' Akquise eines Auftrages für die technische Umsetzung von ELBE+ für Bremen.<br />
+'''Zu tun:'''
+
+<ul>
+<li><div class="li">
+
+Technische und vertragliche Aspekte der Erweiterung von ELBE+ für Bremen beleuchten. Später mit Dataport und LGV abstimmen.<br />
+
+
+</div></li></ul>
+
+
+</div>
+<div class="secedit editbutton_section editbutton_33">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== Landesvermessung Rheinland Pfalz ===
+
+<div class="level3">
+
+'''Beschreibung:''' NBA-Verfahren mit Oracle: Wir haben TF signalisiert, dass wir das können und er gibt es weiter. Kein neuer Stand!
+
+
+</div>
+<div class="secedit editbutton_section editbutton_34">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+== Projekte ==
+
+<div class="level2">
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_35">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== Dataport / Elbe+ Stufe 2 ===
+
+<div class="level3">
+
+'''Beschreibung:''' Aufwandsabschätzung wurde an LGV gegeben. Unser Entwicklungsanteil am Gesamtaufwand ist 23,5 PT. Die Investitionskosten für die Stufe 2 übernimmt die Stadt Hamburg, Die EVUs müssen die höheren Betriebskosten zahlen. Herr Tegtmeyer hat am 19.9.2016 eine E-Mail geschrieben, dass auf Basis der Leistungsbeschreibung die Umsetzung erfolgen kann.<br />
+'''Zu tun:'''<br />
+
+
+<ul>
+<li><div class="li">
+
+Bestellung von Dataport liegt vor.
+
+</div></li></ul>
+
+'''Termine:''' Webpart wurde in KW 46 ausgeliefert, MGW wurde in KW 47 ausgeleifert. Termin für Inbetriebnahme wird auf Wunsch von LGV und Dataport auf die KW2 verschoben.
+
+
+</div>
+<div class="secedit editbutton_section editbutton_36">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+== Intern ==
+
+<div class="level2">
+
+
+
+</div>
+==== deegree Enterprise ====
+
+<div class="level4">
+
+<ul>
+<li><div class="li">
+
+Vertrieb dEE: Angebotsvarianten dEaaP werden derzeit überarbeitet, muss finalisiert werden.<br />
+
+
+</div></li>
+<li><div class="li">
+
+Vertriebsaktivitäten dEE von Ulrich Neunfinger: Dazu fand in KW47 ein erstes Abstimmungsgespräch statt. Ich habe im Drive ein Verzeichnis Vertrieb und dem gemeinsamen Verzeichnis mit lat/lon angelegt und es für ihn freigegeben. Dort liegt auch eine Akquisitionsliste, die ich in KW 48 weiter vervollständige.[https://drive.google.com/drive/folders/0B7JAXGm6lQlRfmZXdkY3M1hWZzNhdjk5UTc4WEVoYmItZE9zcXNJd2RRNldfNmVlZHNybUE drive]<br />
+
+
+</div></li></ul>
+
+—
+
+'''Kooperationsvereinbarung: Stand?''' zu tun: AR gibt den Entwurf an einen Anwalt
+
+
+</div>
+<div class="secedit editbutton_section editbutton_37">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+== Marketing ==
+
+<div class="level2">
+
+<ul>
+<li><div class="li">
+
+Whitepaper: neue Version ist auf der dEE Webseite verfügbar.<br />
+
+
+</div></li>
+<li><div class="li">
+
+Englische Übersetzung der Webseite und des Whitepapers liegt vor, muss nun von TF und AR überarbeitet werden und an neue Version angepasst werden.<br />
+
+
+</div></li>
+<li><div class="li">
+
+ELBE+ Referenz für grit Homepage erstellen, Entwurf mit LGV abstimmen. In der Kundenzeitschrift Datareport von Dataport erscheint demnächst ein Artikel über ELBE+, diesen könnte man als Grundlage nehmen, der Artikel liegt uns vor.
+
+</div></li></ul>
+
+
+</div>
+<div class="secedit editbutton_section editbutton_38">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+= Lothar =
+
+<div class="level1">
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_39">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+== Verkaufspotentiale ==
+
+<div class="level2">
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_40">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== KRZN - Einführung dEE ===
+
+<div class="level3">
+
+Beschreibung: s. [http://vtiger.werne.grit.de/index.php?action=DetailView&module=Potentials&record=16077&parenttab=Marketing vtiger]<br />
+Die Rückfragen von Herrn Gies sind beantwortet worden.<br />
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_41">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== norbit - Homogenisierung unter QGIS ===
+
+<div class="level3">
+
+Der norbit-Kunde hat Herrn Erdwiens einen Termin im Januar angeboten, um das Thema Homogenisierung anzusprechen.<br />
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_42">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== LVGL - Homogenisierung ===
+
+<div class="level3">
+
+kein neuer Stand.<br />
+Herr Degel sagte, dass beim LVGL in diesem Jahr die Budgets verplant seien, so dass in diesem Jahr kein Auftrag für Unterstützungsleistungen mehr erteilt werden könne. Die Unterstützung muss auf das nächste Jahr verschoben werden.<br />
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_43">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== Stadt Remscheid – Einführung dEE ===
+
+<div class="level3">
+
+'''Beschreibung:''' s. [http://vtiger.werne.grit.de/index.php?action=DetailView&module=Potentials&record=15917&parenttab=My%20Home%20Page vtiger]<br />
+Herr Becker war nicht erreichbar.<br />
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_44">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== Stadt Wuppertal – Einführung dEE ===
+
+<div class="level3">
+
+kein neuer Stand.<br />
+Herr Sander hat ggü. Herrn Friebe mitgeteilt, dass das INSPIRE-Thema nicht mehr in seinen Zuständigkeitsbereich falle. Die jetzigen Verantwortlichen seien sehr träge in der Entscheidungsfindung. Es wird noch einige Zeit dauern, bis das Thema dEE für Wuppertal wieder spruchreif werde. Herr Friebe meinte, dass es vor Herbst 2017 keine weiteren Entscheidungen geben werde. Friebe bleibt mit Wuppertal im Gespräch.<br />
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_45">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== T-Systems - Konzeptphase ===
+
+<div class="level3">
+
+Beschreibung: s. [http://vtiger.werne.grit.de/index.php?action=DetailView&module=Potentials&record=16135&parenttab=Marketing vtiger]<br />
+kein neuer Stand.<br />
+Nächster Kontakt mit Herrn Decker ist für den 15.12.2016 vereinbart worden.<br />
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_46">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== Stadt Frankfurt - Einführung dEE ===
+
+<div class="level3">
+
+Beschreibung: s. [http://vtiger.werne.grit.de/index.php?action=DetailView&module=Potentials&record=15952&parenttab=Marketing vtiger]<br />
+kein neuer Stand.<br />
+Herr Eckhard sieht in diesem Jahr keine Möglichkeit mehr, einen HandsOn Workshop zur dEE durch zu führen, obwohl er diesen befürworte. Es wurde vereinbart, Ende Januar, wenn alle Kollegen aus dem Urlaub zurück seien, das Thema wieder aufzugreifen.<br />
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_47">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== lat/lon - dEE ===
+
+<div class="level3">
+
+Herr Neunfinger wird die Rechenzentren in NRW zum Thema dEE vertrieblich betreuen.
+
+
+</div>
+<div class="secedit editbutton_section editbutton_48">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+== Projektarbeit ==
+
+<div class="level2">
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_49">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== LGL BW - GeoIT ===
+
+<div class="level3">
+
+Der Workshop zur Installationsplanung ist durchgeführt worden. Beim LGL besteht immer noch die Auffassung, dass die Behörde, die den Betrieb eines Geofachverfahrens übernimmt, diese Fachverfahren auch zu installieren hat. Dem LGL wurden die Festlegungen aus der Projektvereinbarung vorgelegt, nach denen das LGL die Softwarepakete der Geofachverfahren zu installieren hat und das BITBW den Betrieb übernimmt. Herrn Ritter war dieses nicht bewusst. O-Ton: Wie konnten wir diese Festlegungen bei der Abnahme der Projektvereinigung nur übersehen. Es werden weitere Termine benötigt, um die Installation des Fachverfahrens ATKIS zu planen.<br />
+
+
+Herr Erdmann hat mitgeteilt, dass der Einsatzbericht von mir vom Gesamtprojektleiter in der letzten Woche unterschrieben wurde. Beim Projektbüro ist die Zusendung des unterschriebenen EB anzufordern und bei uns die Rechnungslegung anzustossen.<br />
+'''Termine''':<br />
+06.12.2016 Abstimmung mit Herrn Schmid, AP-Verantwortlicher vom LGL, über das weitere Vorgehen.<br />
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_50">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+=== EnBW ODR - Homogenisierung von ArcFMUT ===
+
+<div class="level3">
+
+Mit dem Kunden ist ein Präsentationstermin abzustimmen, bei dem die Homogenisierungsergebnisse vorgestellt werden sollen.<br />
+Die Migration von ArcFM UT ist bem Kunden verschoben worden, so dass sich der Präsentationstermin in den Januar verschieben wird.<br />
+
+
+
+</div>
+<div class="secedit editbutton_section editbutton_51">
+
+<div class="no">
+
+Bearbeiten
+
+</div>
+
+</div>
+
+</div>
+<div class="docInfo">
+
+moko_2016-12-05.txt · Zuletzt geändert: 05.12.2016 14:05 von 194.115.58.163
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div id="dokuwiki__pagetools">
+
+=== Seiten-Werkzeuge ===
+
+<div class="tools">
+
+* [[tiger/moko_2016-12-05?do=edit|<span>Diese Seite bearbeiten</span>]]
+* [[tiger/moko_2016-12-05?do=revisions|<span>Ältere Versionen</span>]]
+* [[tiger/moko_2016-12-05?do=backlink|<span>Links hierher</span>]]
+* [[#dokuwiki__top|<span>Nach oben</span>]]
+
+
+</div>
+
+</div>
+
+</div>
+<div id="dokuwiki__footer">
+
+<div class="pad">
+
+<div class="buttons">
+
+[http://www.dokuwiki.org/donate [[File:/tiger/lib/tpl/dokuwiki/images/button-donate.gif|80x15px|Donate]]] [http://php.net [[File:/tiger/lib/tpl/dokuwiki/images/button-php.gif|80x15px|Powered by PHP]]] [http://validator.w3.org/check/referer [[File:/tiger/lib/tpl/dokuwiki/images/button-html5.png|80x15px|Valid HTML5]]] [http://jigsaw.w3.org/css-validator/check/referer?profile=css3 [[File:/tiger/lib/tpl/dokuwiki/images/button-css.png|80x15px|Valid CSS]]] [http://dokuwiki.org/ [[File:/tiger/lib/tpl/dokuwiki/images/button-dw.png|80x15px|Driven by DokuWiki]]]
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div class="no">
+
+[[File:/tiger/lib/exe/indexer.php?id=moko_2016-12-05&1481647778|2x1px]]
+
+</div>
+<div id="screen__mode" class="no">
+
+
+
+</div>
